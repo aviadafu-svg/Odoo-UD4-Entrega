@@ -12,7 +12,7 @@ En una empresa de construcción conviven tres áreas que suelen estar desconecta
 
 ---
 
-## 2. Despliegue base con Docker (Persona A — PC Host)
+## 2. Despliegue base con Docker (Aleix — PC Host)
 
 ### Requisitos previos
 - **Docker Desktop** instalado y abierto.
@@ -36,7 +36,7 @@ La base de datos y los archivos subidos se conservan intactos gracias a los vol�
 
 ---
 
-## 3. Trabajo colaborativo en red local (Persona A + Persona B)
+## 3. Trabajo colaborativo en red local (Aleix + Luis)
 1. En el PC Host (donde corre Docker), abre **Panel de control → Sistema y seguridad → Firewall de Windows Defender → Configuración avanzada → Reglas de entrada → Nueva regla…**:
    - **Tipo de regla:** Puerto (`TCP`, puerto específico `8069`).
    - **Acción:** Permitir la conexión.
@@ -45,7 +45,7 @@ La base de datos y los archivos subidos se conservan intactos gracias a los vol�
 
 ---
 
-## 4. Módulos del núcleo ERP (Persona A)
+## 4. Módulos del núcleo ERP (Aleix)
 
 | Módulo | Tipo | Uso en la empresa de construcción |
 | :--- | :--- | :--- |
@@ -71,7 +71,7 @@ La base de datos y los archivos subidos se conservan intactos gracias a los vol�
 
 ---
 
-## 6. Flujo de trabajo principal (Persona A)
+## 6. Flujo de trabajo principal (Aleix)
 1. **Abastecimiento (`Compras → Inventario`):** pedido confirmado a *Materiales y Áridos del Turia S.L.* y recepción validada en almacén.
 2. **Maquinaria (`Mantenimiento`):** inventario de 3 máquinas (*Miniexcavadora CAT-303*, *Grúa GT-28*, *Hormigonera H350*) y petición preventiva abierta.
 3. **Ejecución (`Ventas → Proyecto → Partes de horas → Facturación`):**
